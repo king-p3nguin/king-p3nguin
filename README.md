@@ -7,10 +7,13 @@ Welcome to my GitHub profile!
 
 ## Papers
 
-1. K. Tsuoka, T. Kosugi, M. Watanabe, H. Nishi, and Y.-I. Matsushita, First-Quantized Quantum Simulation with Non-Local Potentials by Matrix-Product-State Encoding, https://doi.org/10.48550/arXiv.2610.00521.
-2. S.-X. Zhang et al., TensorCircuit-NG: A Universal, Composable, and Scalable Platform for Quantum Computing and Quantum Simulation, https://doi.org/10.48550/arXiv.2602.14167.
-3. K. Tsuoka, N. Samejima, E. Toki, T. Nakashima, R. Abe, T. Oyama, and K. Tsukiyama, Oscillating chemiluminescence reaction in the L‐012–H 2 O 2 –KSCN–CuSO 4 –NaOH system, Int. J. Chem. Kinet. 53, 1184 (2021).
-4. E. Toki, S. Osaki, M. Nakamura, K. Tsuoka, N. Samejima, T. Nakashima, R. Abe, T. Oyama, and K. Tsukiyama, Mechanism of the oscillating chemiluminescence reaction in the luminol‐H 2 O 2 ‐KSCN‐CuSO 4 ‐NaOH system, Int. J. Chem. Kinet. 52, 907 (2020).
+### Peer-Reviewed Journals
+- S.-X. Zhang, Y.-Q. Chen, W. Li, J. Sun, W.-G. Ma, P.-L. Zheng, Y.-X. Huang, **K. Tsuoka**, *et al.*, "TensorCircuit-NG: A universal, composable, and scalable platform for quantum computing and quantum simulation," [*Quantum Sci. Technol.* (2026)](https://doi.org/10.1088/2058-9565/aec6d4).
+- **K. Tsuoka**, N. Samejima, E. Toki, T. Nakashima, R. Abe, T. Oyama, and K. Tsukiyama, "Oscillating chemiluminescence reaction in the L-012–H₂O₂–KSCN–CuSO₄–NaOH system," [*Int. J. Chem. Kinet.* **53**, 1184–1192 (2021)](https://doi.org/10.1002/kin.21524).
+- E. Toki, S. Osaki, M. Nakamura, **K. Tsuoka**, N. Samejima, T. Nakashima, R. Abe, T. Oyama, and K. Tsukiyama, "Mechanism of the oscillating chemiluminescence reaction in the luminol–H₂O₂–KSCN–CuSO₄–NaOH system," [*Int. J. Chem. Kinet.* **52**, 907–917 (2020)](https://doi.org/10.1002/kin.21409).
+
+### Preprints
+- **K. Tsuoka**, T. Kosugi, M. Watanabe, H. Nishi, and Y.-I. Matsushita, "First-Quantized Quantum Simulation with Non-Local Potentials by Matrix-Product-State Encoding," [arXiv:2610.00521](https://doi.org/10.48550/arXiv.2610.00521) (2026).
 
 ## Hackathons
 
